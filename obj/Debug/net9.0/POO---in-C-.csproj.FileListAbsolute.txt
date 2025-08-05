@@ -1,0 +1,14 @@
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\bin\Debug\net9.0\POO---in-C-.exe
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\bin\Debug\net9.0\POO---in-C-.deps.json
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\bin\Debug\net9.0\POO---in-C-.runtimeconfig.json
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\bin\Debug\net9.0\POO---in-C-.dll
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\bin\Debug\net9.0\POO---in-C-.pdb
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.AssemblyInfoInputs.cache
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.AssemblyInfo.cs
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.csproj.CoreCompileInputs.cache
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.dll
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\refint\POO---in-C-.dll
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.pdb
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\POO---in-C-.genruntimeconfig.cache
+C:\Users\Miguel\desktop\MIGUEL\poo\POO---in-C-\obj\Debug\net9.0\ref\POO---in-C-.dll
